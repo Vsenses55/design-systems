@@ -11,6 +11,7 @@ systems/sherri.js     Sherri Show TV, with its own working components
 systems/lfb.js        Lead From Behind (Colorectal Cancer Alliance), with its own working components
 systems/sanclemente.js City of San Clemente homepage concept, with its own working components (images in systems/sanclemente/)
 systems/paramount.js  Paramount VX virtual event platform, with its own working components (images in systems/paramount/)
+systems/gabby.js      Gabby's Dollhouse fan redesign, with its own working components (images in systems/gabby/)
 systems/example.js    starter-only example to copy for a new project
 index.html            test page listing every system
 ```
